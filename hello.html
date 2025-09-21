@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Handling Example</title>
+</head>
+<body>
+
+  <h1 id="heading">Hello Naveen!</h1>
+  <button id="btn1">Click Me</button>
+  <button id="btn2">Double Click Me</button>
+  <input type="text" id="textbox" placeholder="Type something...">
+
+  <script>
+    // Event Handling using addEventListener
+
+    // 1. Click Event
+    document.getElementById("btn1").addEventListener("click", function() {
+      document.getElementById("heading").textContent = "Button Clicked!";
+      document.getElementById("heading").style.color = "blue";
+    });
+
+    // 2. Double Click Event
+    document.getElementById("btn2").addEventListener("dblclick", function() {
+      document.getElementById("heading").textContent = "Button Double Clicked!";
+      document.getElementById("heading").style.color = "red";
+    });
+
+    // 3. Keyup Event (when typing in textbox)
+    document.getElementById("textbox").addEventListener("keyup", function() {
+      let value = document.getElementById("textbox").value;
+      document.getElementById("heading").textContent = "You typed: " + value;
+    });
+  </script>
+
+</body>
+</html>
